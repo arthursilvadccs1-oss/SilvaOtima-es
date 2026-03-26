@@ -1,0 +1,22 @@
+{
+  "name": "silva-otimizacoes-bot",
+  "version": "1.0.0",
+  "description": "Bot do Discord para Silva Otimizacoes com tickets e Pix manual por comprovante.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "pix",
+    "tickets"
+  ],
+  "author": "Silva",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.25.1",
+    "dotenv": "^17.3.1"
+  }
+}
